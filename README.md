@@ -17,7 +17,7 @@ It’s basically a fun, interactive “terminal illusion” that runs entirely i
 I made this just for fun for a friend.
 I just wanted to see how far I could go building something that *feels alive* using nothing but vanilla web code.  
 
-Now it’s here — weird, geeky, and kind of awesome.
+Now it’s here — weird, geeky, and kind of awesome..
 
 ---
 
